@@ -1,17 +1,17 @@
 {
   "stations": {
-    "fetchedAtMs": 1796620650484,
+    "fetchedAtMs": 1796666122351,
     "count": 18,
-    "sha256": "1c486fd5942ed0753d8b5655fe8069cd96a856778fd18773aae3caf378572d71"
+    "sha256": "6dca975ea5843038466f9f0f5595ffa1b096ad277d201455ffb9565d02142707"
   },
   "visual": {
-    "fetchedAtMs": 1796620650484,
+    "fetchedAtMs": 1796666122351,
     "count": 156,
-    "sha256": "6d0f6f4253c54bcf36c7d54a9d76a046396b4171a73bee5c765d6da13f87b8e6"
+    "sha256": "26ab942461c679ccd3c980e899bde511da015e465be371ed255282e55cac65fa"
   },
   "starlink": {
-    "fetchedAtMs": 1796620650484,
+    "fetchedAtMs": 1796666122351,
     "count": 11174,
-    "sha256": "a3637a73abe869fb49fd9952a9baf58a3c3a9f221679cf69f819c5d53817bbed"
+    "sha256": "85492fa5bf3129c05843eea5948c6d4dcea1a173a3db1bd36428655684494bc8"
   }
 }
